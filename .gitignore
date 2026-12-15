@@ -1,8 +1,18 @@
-build/
-cache/
-node_modules/
-build-*.cmd
-extract-*.cmd
-configuration.json
+# VEAF Mission Creation Tools v6: tools and scripts installed by veaf-tools-updater.exe
+/veaf*.exe
+/published/
+
+# build outputs
 *.miz
-yarn.lock
+*.miz.bak
+/.veaf-backups/
+/presets-validation-report.md
+
+# generated at build time
+src/scripts/veaf-config.lua
+
+# v5 conversion backup (kept locally, the v5 sources stay in git history)
+/backup_v5/
+
+.DS_Store
+Thumbs.db

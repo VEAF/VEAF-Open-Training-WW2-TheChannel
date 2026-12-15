@@ -1,0 +1,135 @@
+position:
+  latitude: 49.372284
+  longitude: -2.364351
+  timezone: Europe/Guernsey
+versions:
+- name: night-real
+  airport_icao: EGLL
+- name: beforedawn-real-clear
+  airport_icao: EGLL
+  clearsky: true
+- name: sunrise-real-clear
+  airport_icao: EGLL
+  clearsky: true
+- name: dawn-real
+  airport_icao: EGLL
+- name: sunset-real
+  airport_icao: EGLL
+- name: dawn-real-clear
+  airport_icao: EGLL
+  clearsky: true
+- name: dawn-broken
+  weather:
+    temperature: 23.2
+    wind_speed: 4.5
+    wind_direction: 330.0
+    visibility: 1593
+    cloud_type: broken
+    cloud_height: 3400
+- name: dawn-overcast
+  weather:
+    temperature: 16.4
+    wind_speed: 1.0
+    wind_direction: 80.0
+    visibility: 80000
+    cloud_type: overcast
+    cloud_height: 3000
+- name: dawn-overcast-rain
+  weather:
+    temperature: 16.4
+    wind_speed: 1.0
+    wind_direction: 80.0
+    visibility: 80000
+    cloud_type: overcast
+    precipitation: true
+    cloud_height: 2900
+- name: morning-real
+  airport_icao: EGLL
+- name: morning-real-clear
+  airport_icao: EGLL
+  clearsky: true
+- name: morning-broken
+  weather:
+    temperature: 23.2
+    wind_speed: 4.5
+    wind_direction: 330.0
+    visibility: 1593
+    cloud_type: broken
+    cloud_height: 3400
+- name: morning-overcast
+  weather:
+    temperature: 16.4
+    wind_speed: 1.0
+    wind_direction: 80.0
+    visibility: 80000
+    cloud_type: overcast
+    cloud_height: 3000
+- name: morning-overcast-rain
+  weather:
+    temperature: 16.4
+    wind_speed: 1.0
+    wind_direction: 80.0
+    visibility: 80000
+    cloud_type: overcast
+    precipitation: true
+    cloud_height: 2900
+- name: day-real
+  airport_icao: EGLL
+- name: day-real-clear
+  airport_icao: EGLL
+  clearsky: true
+- name: day-broken
+  weather:
+    temperature: 23.2
+    wind_speed: 4.5
+    wind_direction: 330.0
+    visibility: 1593
+    cloud_type: broken
+    cloud_height: 3400
+- name: day-overcast
+  weather:
+    temperature: 16.4
+    wind_speed: 1.0
+    wind_direction: 80.0
+    visibility: 80000
+    cloud_type: overcast
+    cloud_height: 3000
+- name: day-overcast-rain
+  weather:
+    temperature: 16.4
+    wind_speed: 1.0
+    wind_direction: 80.0
+    visibility: 80000
+    cloud_type: overcast
+    precipitation: true
+    cloud_height: 2900
+- name: evening-real
+  airport_icao: EGLL
+- name: evening-real-clear
+  airport_icao: EGLL
+  clearsky: true
+- name: evening-broken
+  weather:
+    temperature: 23.2
+    wind_speed: 4.5
+    wind_direction: 330.0
+    visibility: 1593
+    cloud_type: broken
+    cloud_height: 3400
+- name: evening-overcast
+  weather:
+    temperature: 16.4
+    wind_speed: 1.0
+    wind_direction: 80.0
+    visibility: 80000
+    cloud_type: overcast
+    cloud_height: 3000
+- name: evening-overcast-rain
+  weather:
+    temperature: 16.4
+    wind_speed: 1.0
+    wind_direction: 80.0
+    visibility: 80000
+    cloud_type: overcast
+    precipitation: true
+    cloud_height: 2900
