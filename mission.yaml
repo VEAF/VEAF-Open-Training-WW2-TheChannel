@@ -35,7 +35,8 @@ global_log_level: info
 # ── Mission ─────────────────────────────────────────────────────────────────
 mission:
   language: fr
-  name: VEAF-Open-Training-Mission-WW2-TheChannel
+  name: VEAF_OpenTraining_WW2_TheChannel_ICAO_EGLL  # nom du .miz publié ; EGLL (Heathrow) donne le METAR de la météo réelle du serveur
+  era: WW2
   silence_atc_on_all_airbases: true  # migrated from veaf.silenceAtcOnAllAirbases()
 
 # ── Sécurité ──────────────────────────────────────────────────────────────────
@@ -46,10 +47,6 @@ security:
 # Half of these used to reach neither this file nor the generated Lua (#725).
 module_settings:
   veaf.DEFAULT_GROUND_SPEED_KPH: 25
-  veaf.config.ww2: false
-  veafSecurity.authenticated: false
-  veafSkynet.DynamicSpawn: true
-  veafSkynet.DelayForStartup: 85
 
 # ── Configuration des modules ────────────────────────────────────────────────
 # Activer ou désactiver les modules VEAF et les scripts communautaires.
@@ -113,22 +110,158 @@ modules:
       briefing: Search and destroy a V1 lauching site. The approximative location of this
         site is 9 Nm cap 117° on south east of Boulogne sur Mer
       training: false
-  QRA: true
-  CARRIER: true
+  QRA:
+    enabled: true
+    silence_all: false  # v5 : VeafQRA.ToggleAllSilence(false), les messages QRA restent audibles
+    definitions:
+      - name: QRA_Saint_Omer
+        coalition: RED
+        trigger_zone: QRA_Saint_Omer
+        enemy_coalitions:
+          - BLUE
+        groups_by_enemy_count:
+          - enemy_count: 1
+            groups:
+              - QRA_Saint_Omer_Bf109
+              - QRA_Saint_Omer_Fw190A8
+              - QRA_Saint_Omer_Fw190D9
+            random_pick: 1
+          - enemy_count: 2
+            groups:
+              - QRA_Saint_Omer_Bf109
+              - QRA_Saint_Omer_Fw190A8
+              - QRA_Saint_Omer_Fw190D9
+            random_pick: 1
+          - enemy_count: 3
+            groups:
+              - QRA_Saint_Omer_Bf109
+              - QRA_Saint_Omer_Fw190A8
+              - QRA_Saint_Omer_Fw190D9
+            random_pick: 2
+          - enemy_count: 4
+            groups:
+              - QRA_Saint_Omer_Bf109
+              - QRA_Saint_Omer_Fw190A8
+              - QRA_Saint_Omer_Fw190D9
+            random_pick: 2
+          - enemy_count: 5
+            groups:
+              - QRA_Saint_Omer_Bf109
+              - QRA_Saint_Omer_Fw190A8
+              - QRA_Saint_Omer_Fw190D9
+            random_pick: 3
+          - enemy_count: 6
+            groups:
+              - QRA_Saint_Omer_Bf109
+              - QRA_Saint_Omer_Fw190A8
+              - QRA_Saint_Omer_Fw190D9
+            random_pick: 3
+          - enemy_count: 7
+            groups:
+              - QRA_Saint_Omer_Bf109
+              - QRA_Saint_Omer_Fw190A8
+              - QRA_Saint_Omer_Fw190D9
+            random_pick: 4
+          - enemy_count: 8
+            groups:
+              - QRA_Saint_Omer_Bf109
+              - QRA_Saint_Omer_Fw190A8
+              - QRA_Saint_Omer_Fw190D9
+            random_pick: 4
+          - enemy_count: 9
+            groups:
+              - QRA_Saint_Omer_Bf109
+              - QRA_Saint_Omer_Fw190A8
+              - QRA_Saint_Omer_Fw190D9
+            random_pick: 5
+          - enemy_count: 10
+            groups:
+              - QRA_Saint_Omer_Bf109
+              - QRA_Saint_Omer_Fw190A8
+              - QRA_Saint_Omer_Fw190D9
+            random_pick: 5
+        delay_before_activating: 60
+        delay_before_rearming: 600
+        react_on_helicopters: false
+      - name: QRA_Etaples
+        coalition: RED
+        trigger_zone: QRA_Etaples
+        enemy_coalitions:
+          - BLUE
+        groups_by_enemy_count:
+          - enemy_count: 1
+            groups:
+              - QRA_Etaples_Bf109
+              - QRA_Etaples_Fw190A8
+              - QRA_Etaples_Fw190D9
+            random_pick: 1
+          - enemy_count: 2
+            groups:
+              - QRA_Etaples_Bf109
+              - QRA_Etaples_Fw190A8
+              - QRA_Etaples_Fw190D9
+            random_pick: 1
+          - enemy_count: 3
+            groups:
+              - QRA_Etaples_Bf109
+              - QRA_Etaples_Fw190A8
+              - QRA_Etaples_Fw190D9
+            random_pick: 2
+          - enemy_count: 4
+            groups:
+              - QRA_Etaples_Bf109
+              - QRA_Etaples_Fw190A8
+              - QRA_Etaples_Fw190D9
+            random_pick: 2
+          - enemy_count: 5
+            groups:
+              - QRA_Etaples_Bf109
+              - QRA_Etaples_Fw190A8
+              - QRA_Etaples_Fw190D9
+            random_pick: 3
+          - enemy_count: 6
+            groups:
+              - QRA_Etaples_Bf109
+              - QRA_Etaples_Fw190A8
+              - QRA_Etaples_Fw190D9
+            random_pick: 3
+          - enemy_count: 7
+            groups:
+              - QRA_Etaples_Bf109
+              - QRA_Etaples_Fw190A8
+              - QRA_Etaples_Fw190D9
+            random_pick: 4
+          - enemy_count: 8
+            groups:
+              - QRA_Etaples_Bf109
+              - QRA_Etaples_Fw190A8
+              - QRA_Etaples_Fw190D9
+            random_pick: 4
+          - enemy_count: 9
+            groups:
+              - QRA_Etaples_Bf109
+              - QRA_Etaples_Fw190A8
+              - QRA_Etaples_Fw190D9
+            random_pick: 5
+          - enemy_count: 10
+            groups:
+              - QRA_Etaples_Bf109
+              - QRA_Etaples_Fw190A8
+              - QRA_Etaples_Fw190D9
+            random_pick: 5
+        delay_before_activating: 60
+        delay_before_rearming: 600
+        react_on_helicopters: false
+  CARRIER: false  # pas de porte-avions en 1944 sur cette carte
   # ── Scripts communautaires ──────────────────────────────────────────────────
   # Mettre à false pour exclure un script de la mission construite.
 # Doc: https://veaf.github.io/documentation/dev/mission-maker/GUIDE/#ctld-and-csar-integration
   MIST: false
   STTS: true
-  CTLD: true
+  CTLD: false  # aucun hélicoptère ni zone CTLD dans la mission
   AIEN: false
-  CSAR: true
-  SKYNET:
-    enabled: true
-    include_red_in_radio: false
-    debug_red: false
-    include_blue_in_radio: false
-    debug_blue: false
+  CSAR: false  # la v5 ne chargeait pas CSAR ; aucun hélicoptère dans la mission
+  SKYNET: false  # aucun radar ni SAM en 1944 : Skynet n'a rien à gérer (flak seulement)
   TUM: false
 
 # ── Pipeline de construction ─────────────────────────────────────────────────
@@ -145,7 +278,7 @@ pipeline:
     enabled: true  # src/waypoints.yaml détecté
     bullseye: false  # fonctionnalité v6 que la mission v5 n'avait pas
   spawnable_aircrafts: true  # src/spawnables.yaml détecté
-  weather: true  # src/versions.yaml détecté
+  weather: false  # pas de variantes météo : le serveur VEAF fixe météo et heure (David, 12/10/2026) ; src/versions.yaml garde les variantes de la v5
   dynamic_slot_templates: false  # fonctionnalité v6 que la mission v5 n'avait pas
   warehouses: false  # fonctionnalité v6 que la mission v5 n'avait pas
 
@@ -157,3 +290,29 @@ pipeline:
 #   dev_mode: false         # true = resolve scripts from a local dev repo
 #   # scripts_path: null   # path to VEAF-Mission-Creation-Tools repo root (dev mode)
 #   dynamic_loading: false  # true = load scripts from disk at runtime (dev/test); profile-overridable
+
+# ── Profils de build ─────────────────────────────────────────────────────────
+# Par défaut = serveur VEAF : sécurité active, logs info, une seule mission (la météo est celle du serveur).
+profiles:
+  LOCAL_TEST:
+    global_log_level: debug
+    security:
+      disabled: true
+
+# ── Missions de combat ───────────────────────────────────────────────────────
+combat_missions:
+  - name: Escort-B17-raid-Etaples
+    friendly_name: Escort B17 on a raid to Etaples
+    secured: true
+    radio_menu_enabled: true
+    briefing: |-
+      We will escorting a raid of B17 on a factory of Etaples.
+      Make sure that any B17 is intercepted and destroyed by the Luftwaffe !
+      The bombers are above Biggin Hill and are heading to Dover before attacking Etaples.
+    elements:
+      - name: B17
+        groups:
+          - B17_raid_Etaples_Leader
+          - B17_raid_Etaples_Droite
+          - B17_raid_Etaples_Gauche
+          - B17_raid_Etaples_Arriere
