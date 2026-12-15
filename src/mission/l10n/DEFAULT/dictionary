@@ -1,14 +1,9 @@
-dictionary = {
-    ["DictKey_ActionText_10501"] = "return false -- scripts",
-    ["DictKey_ActionText_10502"] = "return false -- config",
-    ["DictKey_ActionText_10601"] = "return VEAF_DYNAMIC_PATH~=nil",
-    ["DictKey_ActionText_10701"] = "return VEAF_DYNAMIC_PATH==nil",
-    ["DictKey_ActionText_10801"] = "return VEAF_DYNAMIC_MISSIONPATH~=nil",
-    ["DictKey_ActionText_10901"] = "return VEAF_DYNAMIC_MISSIONPATH==nil",
-    ["DictKey_descriptionBlueTask_3"] = "",
-    ["DictKey_descriptionNeutralsTask_4"] = "",
-    ["DictKey_descriptionRedTask_2"] = "",
-    ["DictKey_descriptionText_1"] = "METAR : ${METAR}\
+dictionary = 
+{
+	["DictKey_descriptionBlueTask_3"] = "",
+	["DictKey_descriptionNeutralsTask_4"] = "",
+	["DictKey_descriptionRedTask_2"] = "",
+	["DictKey_descriptionText_1"] = "METAR : ${METAR}\
 =======\
 \
 Le PvP n'est autorisé que dans le cadre de la zone Airquake et de la zone Red vs Blue PVP\
@@ -27,5 +22,24 @@ Nous contacter:\
 - TeamSpeak: ts.veaf.org\
 \
 ",
-    ["DictKey_sortie_5"] = "",
+	["DictKey_sortie_5"] = "",
+	["VEAF_DictKey_ActionText_12001"] = "return false -- VEAF scripts loading mode (false = static, true = dynamic)",
+	["VEAF_DictKey_ActionText_12002"] = "return false -- Mission scripts loading mode (false = static, true = dynamic)",
+	["VEAF_DictKey_ActionText_12003"] = "return VEAF_DYNAMIC_SCRIPTSPATH~=nil",
+	["VEAF_DictKey_ActionText_12004"] = "return VEAF_DYNAMIC_SCRIPTSPATH==nil",
+	["VEAF_DictKey_ActionText_12005"] = "return VEAF_DYNAMIC_MISSIONPATH~=nil",
+	["VEAF_DictKey_ActionText_12006"] = "return VEAF_DYNAMIC_MISSIONPATH==nil",
+	["VEAF_DictKey_ActionText_12007"] = "return true -- declare the CTLD/CSAR sounds so the Mission Editor keeps them",
+	["VEAF_DictKey_ActionText_12008"] = "return VEAF_DYNAMIC_MISSIONPATH==nil -- deferred mission scripts (static mode only)",
+	["VEAF_DictKey_ActionText_12009"] = "return VEAF_DYNAMIC_MISSIONPATH==nil -- deferred mission scripts (static mode only)",
+	["VEAF_DictKey_ActionText_12010"] = "return VEAF_DYNAMIC_MISSIONPATH==nil -- deferred mission scripts (static mode only)",
+	["VEAF_DictKey_ActionText_12011"] = "return VEAF_DYNAMIC_MISSIONPATH==nil -- deferred mission scripts (static mode only)",
+	["VEAF_DictKey_ActionText_12012"] = "return VEAF_DYNAMIC_MISSIONPATH==nil -- deferred mission scripts (static mode only)",
+	["VEAF_DictKey_ActionText_12013"] = "return VEAF_DYNAMIC_MISSIONPATH==nil -- deferred mission scripts (static mode only)",
+	["VEAF_DictKey_ActionText_12014"] = "return VEAF_DYNAMIC_MISSIONPATH==nil -- deferred mission scripts (static mode only)",
+	["VEAF_DictKey_ActionText_12015"] = "return VEAF_DYNAMIC_MISSIONPATH==nil -- deferred mission scripts (static mode only)",
+	["VEAF_DictKey_ActionText_12016"] = "return VEAF_DYNAMIC_MISSIONPATH==nil -- deferred mission scripts (static mode only)",
+	["VEAF_DictKey_ActionText_12017"] = "return VEAF_DYNAMIC_MISSIONPATH==nil -- deferred mission scripts (static mode only)",
+	["VEAF_DictKey_ActionText_12018"] = "return VEAF_DYNAMIC_MISSIONPATH==nil -- deferred mission scripts (static mode only)",
+	["VEAF_DictKey_ActionText_12019"] = "return VEAF_DYNAMIC_MISSIONPATH==nil -- deferred mission scripts (static mode only)",
 } -- end of dictionary

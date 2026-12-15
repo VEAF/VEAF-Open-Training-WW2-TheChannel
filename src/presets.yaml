@@ -1,0 +1,1153 @@
+# presets.yaml — préréglages radio générés par convert-v5 (le plan).
+# Généré automatiquement : ne pas éditer à la main, relancez convert-v5 pour régénérer.
+#
+# - channel_lists : les listes de canaux par rôle radio, que le build projette
+#   automatiquement sur les radios physiques de chaque appareil.
+# - channels_collection : résolution des alias nommés (Guard, Gudauta…) vers leurs
+#   fréquences. Une fréquence sans alias connu reste en clair.
+# - presets_collection / presets_assignments : préréglages par appareil, qui
+#   surchargent le plan quand ils sont présents.
+#
+# Copie fidèle iso-fonctionnelle (référence / rollback, NON chargée) : presets.v5.yaml.
+
+channel_lists:
+  blue:
+    primary_1:
+      1: Guard
+      2: 260.0
+      3: 270.0
+      4: 259.0
+      5: 263.0
+      6: 256.0
+      7: 258.0
+      8: 267.0
+      9: 269.0
+      10: Stennis
+      11: Tarawa
+      12: Roosevelt
+      13: Forrestal
+      14: Magic
+      15: Package01
+      16: Range-KOBULETI
+      17: Texaco-1
+      18: Shell-1
+      19: Shell-2
+      20: Arco-1
+    primary_2:
+      1: Guard
+      2: Archer
+      3: Arctic
+      4: Astro
+      5: Nickel
+      6: Nitro
+      7: Ninja
+      8: Pinder
+      9: Bengal
+      10: Blade
+      11: Gordon
+      12: Gypsy
+      13: Gunstar
+      14: Leica
+      15: Lucid
+      16: Lusty
+      17: Lion
+      18: 118.8
+      19: 118.9
+      20: 118.85
+    fm_substitute:
+      1: 30.0
+      2: 31.0
+      3: 32.0
+      4: 33.0
+      5: 34.0
+      6: 35.0
+      7: 36.0
+      8: 37.0
+      9: 38.0
+      10: Detling
+      11: 40.0
+      12: 41.0
+      13: 42.0
+      14: 43.0
+      15: 44.0
+      16: 45.0
+      17: 46.0
+      18: 47.0
+      19: 48.0
+      20: 49.0
+      21: 50.0
+      22: 51.0
+      23: 52.0
+      24: 53.0
+      25: 54.0
+      26: 55.0
+      27: 56.0
+      28: 57.0
+      29: 58.0
+      30: 59.0
+    fm_supplement:
+      1: 30.0
+      2: 31.0
+      3: 32.0
+      4: 33.0
+      5: 34.0
+      6: 35.0
+      7: 36.0
+      8: 37.0
+      9: 38.0
+      10: Detling
+      11: 40.0
+      12: 41.0
+      13: 42.0
+      14: 43.0
+      15: 44.0
+      16: 45.0
+      17: 46.0
+      18: 47.0
+      19: 48.0
+      20: 49.0
+      21: 50.0
+      22: 51.0
+      23: 52.0
+      24: 53.0
+      25: 54.0
+      26: 55.0
+      27: 56.0
+      28: 57.0
+      29: 58.0
+      30: 59.0
+  red:
+    primary_1:
+      1: Guard
+      2: 260.0
+      3: 270.0
+      4: 259.0
+      5: 263.0
+      6: 256.0
+      7: 258.0
+      8: 267.0
+      9: 269.0
+      10: Stennis
+      11: Tarawa
+      12: Roosevelt
+      13: Forrestal
+      14: Magic
+      15: Package01
+      16: Range-KOBULETI
+      17: Texaco-1
+      18: Shell-1
+      19: Shell-2
+      20: Arco-1
+    primary_2:
+      1: Guard
+      2: Archer
+      3: Arctic
+      4: Astro
+      5: Nickel
+      6: Nitro
+      7: Ninja
+      8: Pinder
+      9: Bengal
+      10: Blade
+      11: Gordon
+      12: Gypsy
+      13: Gunstar
+      14: Leica
+      15: Lucid
+      16: Lusty
+      17: Lion
+      18: 118.8
+      19: 118.9
+      20: 118.85
+    fm_substitute:
+      1: 30.0
+      2: 31.0
+      3: 32.0
+      4: 33.0
+      5: 34.0
+      6: 35.0
+      7: 36.0
+      8: 37.0
+      9: 38.0
+      10: Detling
+      11: 40.0
+      12: 41.0
+      13: 42.0
+      14: 43.0
+      15: 44.0
+      16: 45.0
+      17: 46.0
+      18: 47.0
+      19: 48.0
+      20: 49.0
+      21: 50.0
+      22: 51.0
+      23: 52.0
+      24: 53.0
+      25: 54.0
+      26: 55.0
+      27: 56.0
+      28: 57.0
+      29: 58.0
+      30: 59.0
+    fm_supplement:
+      1: 30.0
+      2: 31.0
+      3: 32.0
+      4: 33.0
+      5: 34.0
+      6: 35.0
+      7: 36.0
+      8: 37.0
+      9: 38.0
+      10: Detling
+      11: 40.0
+      12: 41.0
+      13: 42.0
+      14: 43.0
+      15: 44.0
+      16: 45.0
+      17: 46.0
+      18: 47.0
+      19: 48.0
+      20: 49.0
+      21: 50.0
+      22: 51.0
+      23: 52.0
+      24: 53.0
+      25: 54.0
+      26: 55.0
+      27: 56.0
+      28: 57.0
+      29: 58.0
+      30: 59.0
+presets_collection:
+  blue_presets:
+    blue_fw_190:
+      title: Blue coalition - FW[-]190.* (iso-functional)
+      radios:
+        radio_1: radio_blue_fw_190_1
+    blue_p_47d:
+      title: Blue coalition - P[-]47D.* (iso-functional)
+      radios:
+        radio_1: radio_blue_p_47d_1
+        radio_2: radio_blue_p_47d_2
+    blue_p_51d:
+      title: Blue coalition - P[-]51D.* (iso-functional)
+      radios:
+        radio_1: radio_blue_p_51d_1
+        radio_2: radio_blue_p_51d_2
+    blue_spitfire:
+      title: Blue coalition - Spitfire.* (iso-functional)
+      radios:
+        radio_1: radio_blue_spitfire_1
+    blue_yak_52:
+      title: Blue coalition - Yak-52 (iso-functional)
+      radios:
+        radio_1: radio_blue_yak_52_1
+    blue_a_10c:
+      title: Blue coalition - A[-]10C.* (iso-functional)
+      radios:
+        radio_1: radio_blue_a_10c_1
+        radio_2: radio_blue_a_10c_2
+        radio_3: radio_blue_a_10c_3
+    blue_f_14:
+      title: Blue coalition - F[-]14.* (iso-functional)
+      radios:
+        radio_1: radio_blue_f_14_1
+        radio_2: radio_blue_f_14_2
+    blue_t_45:
+      title: Blue coalition - T-45 (iso-functional)
+      radios:
+        radio_1: radio_blue_t_45_1
+    blue_ka_50:
+      title: Blue coalition - Ka[-]50.* (iso-functional)
+      radios:
+        radio_1: radio_blue_ka_50_1
+        radio_2: radio_blue_ka_50_2
+  red_presets:
+    red_fw_190:
+      title: Red coalition - FW[-]190.* (iso-functional)
+      radios:
+        radio_1: radio_red_fw_190_1
+    red_p_47d:
+      title: Red coalition - P[-]47D.* (iso-functional)
+      radios:
+        radio_1: radio_red_p_47d_1
+        radio_2: radio_red_p_47d_2
+    red_p_51d:
+      title: Red coalition - P[-]51D.* (iso-functional)
+      radios:
+        radio_1: radio_red_p_51d_1
+        radio_2: radio_red_p_51d_2
+    red_spitfire:
+      title: Red coalition - Spitfire.* (iso-functional)
+      radios:
+        radio_1: radio_red_spitfire_1
+    red_yak_52:
+      title: Red coalition - Yak-52 (iso-functional)
+      radios:
+        radio_1: radio_red_yak_52_1
+    red_f_14:
+      title: Red coalition - F[-]14.* (iso-functional)
+      radios:
+        radio_1: radio_red_f_14_1
+        radio_2: radio_red_f_14_2
+    red_t_45:
+      title: Red coalition - T-45 (iso-functional)
+      radios:
+        radio_1: radio_red_t_45_1
+    red_ka_50:
+      title: Red coalition - Ka[-]50.* (iso-functional)
+      radios:
+        radio_1: radio_red_ka_50_1
+        radio_2: radio_red_ka_50_2
+radios_collection:
+  blue_radios:
+    radio_blue_fw_190_1:
+      title: FW[-]190.* radio 1
+      type: vhf
+      channels:
+        1: 39.0
+        2: 38.4
+        3: 41.0
+        4: 42.0
+        5: 38.4
+    radio_blue_p_47d_1:
+      title: P[-]47D.* radio 1
+      type: vhf
+      channels:
+        1: Guard
+        2: Archer
+        3: Arctic
+        4: Astro
+    radio_blue_p_47d_2:
+      title: P[-]47D.* radio 2
+      type: uhf
+      channels:
+        1: 108.9
+    radio_blue_p_51d_1:
+      title: P[-]51D.* radio 1
+      type: vhf
+      channels:
+        1: Guard
+        2: Archer
+        3: Arctic
+        4: Astro
+    radio_blue_p_51d_2:
+      title: P[-]51D.* radio 2
+      type: uhf
+      channels:
+        1: 108.9
+    radio_blue_spitfire_1:
+      title: Spitfire.* radio 1
+      type: vhf
+      channels:
+        1: Guard
+        2: Archer
+        3: Arctic
+        4: Astro
+        5: 108.9
+    radio_blue_yak_52_1:
+      title: Yak-52 radio 1
+      type: uhf
+      channels:
+        1: 0.625
+        2: 0.303
+        3: 0.289
+        4: 0.591
+        5: 0.408
+        6: 0.803
+        7: 0.443
+        8: 0.215
+    radio_blue_a_10c_1:
+      title: A[-]10C.* radio 1
+      type: vhf
+      channels:
+        1: Guard
+        2: Archer
+        3: Arctic
+        4: Astro
+        5: Nickel
+        6: Nitro
+        7: Ninja
+        8: Pinder
+        9: Bengal
+        10: Blade
+        11: Gordon
+        12: Gypsy
+        13: Gunstar
+        14: Leica
+        15: Lucid
+        16: Lusty
+        17: Lion
+        18:
+          freq: 118.8
+          mod: 0
+        19:
+          freq: 118.9
+          mod: 0
+        20:
+          freq: 118.85
+          mod: 0
+        21:
+          freq: 0.0
+          mod: 1
+        22:
+          freq: 0.0
+          mod: 1
+        23:
+          freq: 0.0
+          mod: 1
+        24:
+          freq: 0.0
+          mod: 1
+        25:
+          freq: 0.0
+          mod: 1
+    radio_blue_a_10c_2:
+      title: A[-]10C.* radio 2
+      type: uhf
+      channels:
+        1: Guard
+        2:
+          freq: 260.0
+          mod: 0
+        3:
+          freq: 270.0
+          mod: 0
+        4:
+          freq: 259.0
+          mod: 0
+        5:
+          freq: 263.0
+          mod: 0
+        6:
+          freq: 256.0
+          mod: 0
+        7:
+          freq: 258.0
+          mod: 0
+        8:
+          freq: 267.0
+          mod: 0
+        9:
+          freq: 269.0
+          mod: 0
+        10: Stennis
+        11: Tarawa
+        12: Roosevelt
+        13: Forrestal
+        14: Magic
+        15: Package01
+        16: Range-KOBULETI
+        17: Texaco-1
+        18: Shell-1
+        19: Shell-2
+        20: Arco-1
+        21:
+          freq: 0.0
+          mod: 1
+        22:
+          freq: 0.0
+          mod: 1
+        23:
+          freq: 0.0
+          mod: 1
+        24:
+          freq: 0.0
+          mod: 1
+        25:
+          freq: 0.0
+          mod: 1
+        26:
+          freq: 0.0
+          mod: 1
+    radio_blue_a_10c_3:
+      title: A[-]10C.* radio 3
+      type: fm
+      channels:
+        1:
+          freq: 30.0
+          mod: 1
+        2:
+          freq: 31.0
+          mod: 1
+        3:
+          freq: 32.0
+          mod: 1
+        4:
+          freq: 33.0
+          mod: 1
+        5:
+          freq: 34.0
+          mod: 1
+        6:
+          freq: 35.0
+          mod: 1
+        7:
+          freq: 36.0
+          mod: 1
+        8:
+          freq: 37.0
+          mod: 1
+        9:
+          freq: 38.0
+          mod: 1
+        10: Detling
+        11:
+          freq: 40.0
+          mod: 1
+        12:
+          freq: 41.0
+          mod: 1
+        13:
+          freq: 42.0
+          mod: 1
+        14:
+          freq: 43.0
+          mod: 1
+        15:
+          freq: 44.0
+          mod: 1
+        16:
+          freq: 45.0
+          mod: 1
+        17:
+          freq: 46.0
+          mod: 1
+        18:
+          freq: 47.0
+          mod: 1
+        19:
+          freq: 48.0
+          mod: 1
+        20:
+          freq: 49.0
+          mod: 1
+        21:
+          freq: 50.0
+          mod: 1
+        22:
+          freq: 51.0
+          mod: 1
+        23:
+          freq: 52.0
+          mod: 1
+        24:
+          freq: 53.0
+          mod: 1
+        25:
+          freq: 54.0
+          mod: 1
+        26:
+          freq: 55.0
+          mod: 1
+        27:
+          freq: 56.0
+          mod: 1
+        28:
+          freq: 57.0
+          mod: 1
+        29:
+          freq: 58.0
+          mod: 1
+        30:
+          freq: 59.0
+          mod: 1
+    radio_blue_f_14_1:
+      title: F[-]14.* radio 1
+      type: uhf
+      channels:
+        1: Guard
+        2: 260.0
+        3: 270.0
+        4: 259.0
+        5: 263.0
+        6: 256.0
+        7: 258.0
+        8: 267.0
+        9: 269.0
+        10: Stennis
+        11: Tarawa
+        12: Roosevelt
+        13: Forrestal
+        14: Magic
+        15: Package01
+        16: Range-KOBULETI
+        17: Texaco-1
+        18: Shell-1
+        19: Shell-2
+        20: Arco-1
+    radio_blue_f_14_2:
+      title: F[-]14.* radio 2
+      type: vhf
+      channels:
+        1: Guard
+        2: Archer
+        3: Arctic
+        4: Astro
+        5: Nickel
+        6: Nitro
+        7: Ninja
+        8: Pinder
+        9: Bengal
+        10: Blade
+        11: Gordon
+        12: Gypsy
+        13: Gunstar
+        14: Leica
+        15: Lucid
+        16: Lusty
+        17: Lion
+        18:
+          freq: 118.8
+          mod: 0
+        19:
+          freq: 118.9
+          mod: 0
+        20:
+          freq: 118.85
+          mod: 0
+        21:
+          freq: 0.0
+          mod: 1
+        22:
+          freq: 0.0
+          mod: 1
+        23:
+          freq: 0.0
+          mod: 1
+        24:
+          freq: 0.0
+          mod: 1
+        25:
+          freq: 0.0
+          mod: 1
+        26:
+          freq: 0.0
+          mod: 1
+        27:
+          freq: 0.0
+          mod: 1
+        28:
+          freq: 0.0
+          mod: 1
+        29:
+          freq: 0.0
+          mod: 1
+        30:
+          freq: 0.0
+          mod: 1
+    radio_blue_t_45_1:
+      title: T-45 radio 1
+      type: uhf
+      channels:
+        1: Guard
+        2:
+          freq: 260.0
+          mod: 0
+        3:
+          freq: 270.0
+          mod: 0
+        4:
+          freq: 259.0
+          mod: 0
+        5:
+          freq: 263.0
+          mod: 0
+        6:
+          freq: 256.0
+          mod: 0
+        7:
+          freq: 258.0
+          mod: 0
+        8:
+          freq: 267.0
+          mod: 0
+        9:
+          freq: 269.0
+          mod: 0
+        10: Stennis
+        11: Tarawa
+        12: Roosevelt
+        13: Forrestal
+        14: Magic
+        15: Package01
+        16: Range-KOBULETI
+        17: Texaco-1
+        18: Shell-1
+        19: Shell-2
+        20: Arco-1
+        21:
+          freq: 0.0
+          mod: 0
+        22:
+          freq: 0.0
+          mod: 0
+        23:
+          freq: 0.0
+          mod: 0
+        24:
+          freq: 0.0
+          mod: 0
+        25:
+          freq: 0.0
+          mod: 0
+        26:
+          freq: 0.0
+          mod: 0
+        27:
+          freq: 0.0
+          mod: 0
+        28:
+          freq: 0.0
+          mod: 0
+        29:
+          freq: 0.0
+          mod: 0
+        30:
+          freq: 0.0
+          mod: 0
+    radio_blue_ka_50_1:
+      title: Ka[-]50.* radio 1
+      type: fm
+      channels:
+        1: 30.0
+        2: 31.0
+        3: 32.0
+        4: 33.0
+        5: 34.0
+        6: 35.0
+        7: 36.0
+        8: 37.0
+        9: 38.0
+        10: Detling
+    radio_blue_ka_50_2:
+      title: Ka[-]50.* radio 2
+      type: uhf
+      channels:
+        1: 0.441
+        2: 0.442
+        3: 0.443
+        4: 0.444
+        5: 0.445
+        6: 0.446
+        7: 0.447
+        8: 0.448
+        9: 0.449
+        10: 0.45
+        11: 0.451
+        12: 0.452
+        13: 0.453
+        14: 0.454
+        15: 0.455
+        16: 0.456
+  red_radios:
+    radio_red_fw_190_1:
+      title: FW[-]190.* radio 1
+      type: vhf
+      channels:
+        1: 39.0
+        2: 38.4
+        3: 41.0
+        4: 42.0
+        5: 38.4
+    radio_red_p_47d_1:
+      title: P[-]47D.* radio 1
+      type: vhf
+      channels:
+        1: Guard
+        2: Archer
+        3: Arctic
+        4: Astro
+    radio_red_p_47d_2:
+      title: P[-]47D.* radio 2
+      type: uhf
+      channels:
+        1: 108.9
+    radio_red_p_51d_1:
+      title: P[-]51D.* radio 1
+      type: vhf
+      channels:
+        1: Guard
+        2: Archer
+        3: Arctic
+        4: Astro
+    radio_red_p_51d_2:
+      title: P[-]51D.* radio 2
+      type: uhf
+      channels:
+        1: 108.9
+    radio_red_spitfire_1:
+      title: Spitfire.* radio 1
+      type: vhf
+      channels:
+        1: Guard
+        2: Archer
+        3: Arctic
+        4: Astro
+        5: 108.9
+    radio_red_yak_52_1:
+      title: Yak-52 radio 1
+      type: uhf
+      channels:
+        1: 0.625
+        2: 0.303
+        3: 0.289
+        4: 0.591
+        5: 0.408
+        6: 0.803
+        7: 0.443
+        8: 0.215
+    radio_red_f_14_1:
+      title: F[-]14.* radio 1
+      type: uhf
+      channels:
+        1: Guard
+        2: 260.0
+        3: 270.0
+        4: 259.0
+        5: 263.0
+        6: 256.0
+        7: 258.0
+        8: 267.0
+        9: 269.0
+        10: Stennis
+        11: Tarawa
+        12: Roosevelt
+        13: Forrestal
+        14: Magic
+        15: Package01
+        16: Range-KOBULETI
+        17: Texaco-1
+        18: Shell-1
+        19: Shell-2
+        20: Arco-1
+    radio_red_f_14_2:
+      title: F[-]14.* radio 2
+      type: vhf
+      channels:
+        1: Guard
+        2: Archer
+        3: Arctic
+        4: Astro
+        5: Nickel
+        6: Nitro
+        7: Ninja
+        8: Pinder
+        9: Bengal
+        10: Blade
+        11: Gordon
+        12: Gypsy
+        13: Gunstar
+        14: Leica
+        15: Lucid
+        16: Lusty
+        17: Lion
+        18:
+          freq: 118.8
+          mod: 0
+        19:
+          freq: 118.9
+          mod: 0
+        20:
+          freq: 118.85
+          mod: 0
+        21:
+          freq: 0.0
+          mod: 1
+        22:
+          freq: 0.0
+          mod: 1
+        23:
+          freq: 0.0
+          mod: 1
+        24:
+          freq: 0.0
+          mod: 1
+        25:
+          freq: 0.0
+          mod: 1
+        26:
+          freq: 0.0
+          mod: 1
+        27:
+          freq: 0.0
+          mod: 1
+        28:
+          freq: 0.0
+          mod: 1
+        29:
+          freq: 0.0
+          mod: 1
+        30:
+          freq: 0.0
+          mod: 1
+    radio_red_t_45_1:
+      title: T-45 radio 1
+      type: uhf
+      channels:
+        1: Guard
+        2:
+          freq: 260.0
+          mod: 0
+        3:
+          freq: 270.0
+          mod: 0
+        4:
+          freq: 259.0
+          mod: 0
+        5:
+          freq: 263.0
+          mod: 0
+        6:
+          freq: 256.0
+          mod: 0
+        7:
+          freq: 258.0
+          mod: 0
+        8:
+          freq: 267.0
+          mod: 0
+        9:
+          freq: 269.0
+          mod: 0
+        10: Stennis
+        11: Tarawa
+        12: Roosevelt
+        13: Forrestal
+        14: Magic
+        15: Package01
+        16: Range-KOBULETI
+        17: Texaco-1
+        18: Shell-1
+        19: Shell-2
+        20: Arco-1
+        21:
+          freq: 0.0
+          mod: 0
+        22:
+          freq: 0.0
+          mod: 0
+        23:
+          freq: 0.0
+          mod: 0
+        24:
+          freq: 0.0
+          mod: 0
+        25:
+          freq: 0.0
+          mod: 0
+        26:
+          freq: 0.0
+          mod: 0
+        27:
+          freq: 0.0
+          mod: 0
+        28:
+          freq: 0.0
+          mod: 0
+        29:
+          freq: 0.0
+          mod: 0
+        30:
+          freq: 0.0
+          mod: 0
+    radio_red_ka_50_1:
+      title: Ka[-]50.* radio 1
+      type: fm
+      channels:
+        1: 30.0
+        2: 31.0
+        3: 32.0
+        4: 33.0
+        5: 34.0
+        6: 35.0
+        7: 36.0
+        8: 37.0
+        9: 38.0
+        10: Detling
+    radio_red_ka_50_2:
+      title: Ka[-]50.* radio 2
+      type: uhf
+      channels:
+        1: 0.441
+        2: 0.442
+        3: 0.443
+        4: 0.444
+        5: 0.445
+        6: 0.446
+        7: 0.447
+        8: 0.448
+        9: 0.449
+        10: 0.45
+        11: 0.451
+        12: 0.452
+        13: 0.453
+        14: 0.454
+        15: 0.455
+        16: 0.456
+presets_assignments:
+  blue:
+    plane:
+      FW[-]190.*: blue_fw_190
+      P[-]47D.*: blue_p_47d
+      P[-]51D.*: blue_p_51d
+      Spitfire.*: blue_spitfire
+      Yak-52: blue_yak_52
+      A[-]10C.*: blue_a_10c
+      F[-]14.*: blue_f_14
+      T-45: blue_t_45
+      Ka[-]50.*: blue_ka_50
+    helicopter:
+      Ka[-]50.*: blue_ka_50
+  red:
+    plane:
+      FW[-]190.*: red_fw_190
+      P[-]47D.*: red_p_47d
+      P[-]51D.*: red_p_51d
+      Spitfire.*: red_spitfire
+      Yak-52: red_yak_52
+      F[-]14.*: red_f_14
+      T-45: red_t_45
+      Ka[-]50.*: red_ka_50
+    helicopter:
+      Ka[-]50.*: red_ka_50
+channels_collection:
+  aliases:
+    Archer:
+      title: Archer
+      freqs:
+        vhf: 120.0
+        uhf: 390.0
+    Arco-1:
+      title: Arco-1/BM/64Y
+      freqs:
+        uhf: 290.5
+    Arctic:
+      title: Arctic
+      freqs:
+        vhf: 120.1
+        uhf: 390.1
+    Astro:
+      title: Astro
+      freqs:
+        vhf: 120.2
+        uhf: 390.2
+    Bengal:
+      title: Bengal
+      freqs:
+        vhf: 120.7
+        uhf: 390.7
+    Blade:
+      title: Blade
+      freqs:
+        vhf: 120.8
+        uhf: 390.8
+    Detling:
+      title: Detling
+      freqs:
+        fm: 39.0
+        vhf: 118.6
+        uhf: 250.6
+    Forrestal:
+      title: Forrestal / 13X
+      freqs:
+        uhf: 228.0
+    Gordon:
+      title: Gordon
+      freqs:
+        vhf: 120.9
+        uhf: 390.9
+    Guard:
+      title: Guard
+      freqs:
+        uhf: 243.0
+        vhf: 121.5
+    Gunstar:
+      title: Gunstar
+      freqs:
+        vhf: 121.2
+        uhf: 391.2
+    Gypsy:
+      title: Gypsy
+      freqs:
+        vhf: 121.1
+        uhf: 391.1
+    Leica:
+      title: Leica
+      freqs:
+        vhf: 121.3
+        uhf: 391.3
+    Lion:
+      title: Lion
+      freqs:
+        vhf: 121.7
+        uhf: 391.7
+    Lucid:
+      title: Lucid
+      freqs:
+        vhf: 121.4
+        uhf: 391.4
+    Lusty:
+      title: Lusty
+      freqs:
+        vhf: 121.6
+        uhf: 391.6
+    Magic:
+      title: Magic
+      freqs:
+        uhf: 282.2
+    Nickel:
+      title: Nickel
+      freqs:
+        vhf: 120.3
+        uhf: 390.3
+    Ninja:
+      title: Ninja
+      freqs:
+        vhf: 120.5
+        uhf: 390.5
+    Nitro:
+      title: Nitro
+      freqs:
+        vhf: 120.4
+        uhf: 390.4
+    Package01:
+      title: Package 01
+      freqs:
+        uhf: 291.0
+    Pinder:
+      title: Pinder
+      freqs:
+        vhf: 120.6
+        uhf: 390.6
+    Range-KOBULETI:
+      title: Range KOBULETI
+      freqs:
+        uhf: 305.1
+    Roosevelt:
+      title: Roosevelt / 12X
+      freqs:
+        uhf: 227.0
+    Shell-1:
+      title: Shell-1/BS/62Y
+      freqs:
+        uhf: 290.3
+    Shell-2:
+      title: Shell-2/BM/63Y
+      freqs:
+        uhf: 290.4
+    Stennis:
+      title: Stennis / 10X
+      freqs:
+        uhf: 225.0
+    Tarawa:
+      title: Tarawa / 11X
+      freqs:
+        uhf: 226.0
+    Texaco-1:
+      title: Texaco-1/BS/60Y
+      freqs:
+        uhf: 290.1
