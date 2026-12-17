@@ -259,7 +259,6 @@ modules:
   MIST: false
   STTS: true
   CTLD: false  # aucun hélicoptère ni zone CTLD dans la mission
-  AIEN: false
   CSAR: false  # la v5 ne chargeait pas CSAR ; aucun hélicoptère dans la mission
   SKYNET: false  # aucun radar ni SAM en 1944 : Skynet n'a rien à gérer (flak seulement)
   TUM: false
